@@ -1,0 +1,11 @@
+# EcoLoop - reescritura de URLs hacia el front controller (Apache)
+RewriteEngine On
+
+# Proteger las carpetas internas del acceso directo por URL
+# (solo public/ debe ser accesible desde el navegador)
+RewriteRule ^(BD|config|core|controller|entities|libs|model|vistas|view)/ - [F,L]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ index.php?url=$1 [QSA,L]
+

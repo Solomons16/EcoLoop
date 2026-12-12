@@ -1,0 +1,151 @@
+/* login.css - generado TAL CUAL desde ecoloop-login/index.html (alcance .auth-body) */
+.auth-body /*
+    La tarjeta está diseñada sobre un lienzo de 720 x 946 px.
+    --u equivale a 1 px de ese lienzo y se escala con el ancho de la tarjeta, .auth-body así el panel se ve idéntico en cualquier pantalla.
+  */
+  :root { --azul: #0b56a3;
+    --azul-oscuro: #052f5b;
+    --texto: #0a1f44;
+    --gris-texto: #62656f;
+    --borde: #d3d8e1; }
+.auth-body .card, .auth-body .card * { box-sizing: border-box; margin: 0; padding: 0; }
+.auth-body .card { --u: calc(100cqw / 720);
+    container-type: inline-size;
+    position: relative;
+    width: min(720px, 100%);
+    aspect-ratio: 720 / 946;
+    background: #fbfcfd;
+    border-radius: calc(var(--u) * 12);
+    overflow: hidden;
+    box-shadow: 0 22px 60px rgba(8, 40, 80, .28);; border: 0; }
+.auth-body .card > * { position: absolute; }
+.auth-body .card img { display: block; max-width: none; user-select: none; -webkit-user-drag: none; }
+.auth-body /* ---------- Gráficos recortados del diseño ---------- */
+  .marca { left: calc(var(--u) * 97);  top: calc(var(--u) * 16);  width: calc(var(--u) * 525); }
+.auth-body .hoja-superior { right: calc(var(--u) * -30); top: calc(var(--u) * -12); left: auto; width: calc(var(--u) * 228); }
+.auth-body .pie {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  top: auto;
+  width: 100%;
+  height: auto;
+  transform: scale(1.09) translateY(5%);
+  transform-origin: bottom center;
+  pointer-events: none;
+}
+.auth-body .udi { left: calc(var(--u) * 250); top: calc(var(--u) * 801); width: calc(var(--u) * 222); }
+.auth-body .divisor { left: calc(var(--u) * 72);
+    top: calc(var(--u) * 337);
+    width: calc(var(--u) * 575);
+    height: 1px;
+    background: linear-gradient(90deg, transparent, #cdd5de 20%, #cdd5de 80%, transparent); }
+.auth-body /* ---------- Título ---------- */
+  .titulo { left: calc(var(--u) * 180);
+    top: calc(var(--u) * 360);
+    height: calc(var(--u) * 72);
+    display: flex;
+    align-items: center;
+    white-space: nowrap;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    font-size: calc(var(--u) * 40);
+    color: var(--texto);
+    letter-spacing: calc(var(--u) * -.4); }
+.auth-body .titulo img { width: calc(var(--u) * 84); height: auto; margin-right: calc(var(--u) * 12); }
+.auth-body /* ---------- Formulario ---------- */
+  form { inset: 0; }
+.auth-body .card form > * { position: absolute; }
+.auth-body .campo { left: calc(var(--u) * 68);
+    width: calc(var(--u) * 585);
+    height: calc(var(--u) * 77);
+    display: flex;
+    align-items: center;
+    background: linear-gradient(#fdfdfe, #f8f9fb);
+    border: calc(var(--u) * 2) solid var(--borde);
+    border-radius: calc(var(--u) * 22);
+    box-shadow: inset 0 1px 2px rgba(20, 40, 80, .06);
+    transition: border-color .2s, box-shadow .2s; }
+.auth-body .campo:focus-within { border-color: var(--azul); box-shadow: none; outline: none; }
+.auth-body .campo.usuario { top: calc(var(--u) * 438); }
+.auth-body .campo.clave { top: calc(var(--u) * 534); }
+.auth-body .campo .icono { flex: none;
+    width: calc(var(--u) * 35);
+    height: calc(var(--u) * 40);
+    margin-left: calc(var(--u) * 27);
+    margin-right: calc(var(--u) * 27);
+    fill: #0a3a66; }
+.auth-body .campo input { flex: 1;
+    min-width: 0;
+    height: 100%;
+    border: 0;
+    outline: 0;
+    box-shadow: none;
+    background: transparent;
+    font: 400 max(16px, calc(var(--u) * 23.7)) 'Inter', sans-serif;
+    color: var(--texto);
+    padding-top: calc(var(--u) * 5); }
+.auth-body .campo input::placeholder { color: #666a74; opacity: 1; }
+
+/* Quitar el relleno azul que Chrome pone al autocompletar (usuario/contraseña) */
+.auth-body .campo input:-webkit-autofill,
+.auth-body .campo input:-webkit-autofill:hover,
+.auth-body .campo input:-webkit-autofill:focus {
+    -webkit-box-shadow: 0 0 0 1000px #fdfdfe inset;
+    -webkit-text-fill-color: var(--texto);
+    caret-color: var(--texto);
+    transition: background-color 99999s ease-in-out 0s;
+}
+.auth-body .ojo { flex: none;
+    width: calc(var(--u) * 68);
+    height: 100%;
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+    display: grid;
+    place-items: center;
+    border-radius: 0 calc(var(--u) * 22) calc(var(--u) * 22) 0; }
+.auth-body .ojo svg { width: calc(var(--u) * 36); height: calc(var(--u) * 36);
+    fill: none; stroke: #1f3d58; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+.auth-body .ojo:focus-visible { outline: 3px solid var(--azul); outline-offset: -4px; }
+.auth-body .olvido { right: calc(var(--u) * 67);
+    top: calc(var(--u) * 636);
+    height: calc(var(--u) * 32);
+    display: flex;
+    align-items: center;
+    font-size: max(12px, calc(var(--u) * 20.5));
+    color: var(--azul);
+    text-decoration: none; }
+.auth-body .olvido:hover { text-decoration: underline; }
+.auth-body .olvido:focus-visible { outline: 3px solid var(--azul); outline-offset: 3px; border-radius: 4px; }
+.auth-body .error { left: calc(var(--u) * 72);
+    top: calc(var(--u) * 614);
+    font-size: max(12px, calc(var(--u) * 19));
+    color: #b42318;
+    display: none; }
+.auth-body .error.visible { display: block; }
+.auth-body .card form .btn { left: calc(var(--u) * 68);
+    top: calc(var(--u) * 696);
+    width: calc(var(--u) * 585);
+    height: calc(var(--u) * 66);
+    border: 0;
+    border-radius: 999px;
+    background: linear-gradient(#0a62ad, #015a9b);
+    color: #fff;
+    font: 600 max(16px, calc(var(--u) * 27)) 'Inter', sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: calc(var(--u) * 23);
+    cursor: pointer;
+    transition: filter .2s, transform .1s;; border: 0; }
+.auth-body .btn:hover { filter: brightness(1.1); }
+.auth-body .btn:active { transform: translateY(1px); }
+.auth-body .btn:focus-visible { outline: 3px solid #7cc242; outline-offset: 3px; }
+.auth-body .btn:disabled { opacity: .7; cursor: wait; }
+.auth-body .card form .btn svg { width: calc(var(--u) * 36); height: calc(var(--u) * 36);
+    fill: none; stroke: #fff; stroke-width: 2.8; stroke-linecap: round; stroke-linejoin: round; }
+
+@media (prefers-reduced-motion: reduce) { .auth-body * { transition: none !important; } }
+
