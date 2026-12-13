@@ -140,3 +140,18 @@ EcoLoop/
 - Las recolecciones nunca se eliminan físicamente: estados `activo → corregido/anulado` con motivo y usuario.
 - Toda acción relevante queda en la tabla `auditoria` (usuario, acción, tabla, registro, detalle, IP, fecha/hora).
 
+## 📸 Capturas de pantalla
+
+### Inicio de sesión
+![Inicio de sesión](assets/screenshots/login.png)
+
+### Panel principal
+![Dashboard](assets/screenshots/panel.png)
+
+### Gestión de usuarios
+![Gestión de usuarios](assets/screenshots/panel2.png)
+
+### Reportes
+![Reportes](assets/screenshots/reportes.png)
+### qr
+![CodigosQR](assets/screenshots/qr.png)
