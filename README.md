@@ -143,15 +143,15 @@ EcoLoop/
 ## 📸 Capturas de pantalla
 
 ### Inicio de sesión
-![Inicio de sesión](assets/screenshots/login.png)
+![Inicio de sesión](assets/screenshots/login.PNG)
 
 ### Panel principal
-![Dashboard](assets/screenshots/panel.png)
+![Dashboard](assets/screenshots/panel.PNG)
 
 ### Gestión de usuarios
-![Gestión de usuarios](assets/screenshots/panel2.png)
+![Gestión de usuarios](assets/screenshots/panel2.PNG)
 
 ### Reportes
-![Reportes](assets/screenshots/reportes.png)
+![Reportes](assets/screenshots/reportes.PNG)
 ### qr
-![CodigosQR](assets/screenshots/qr.png)
+![CodigosQR](assets/screenshots/qr.PNG)
